@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaFlow - Til O'rganish Platformasi</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🌍 LinguaFlow</a>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="uz">UZ</button>
+                <button class="lang-btn" data-lang="ru">RU</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#languages">Tillar</a></li>
+                <li><a href="#courses">Kurslar</a></li>
+                <li><a href="#test">Test</a></li>
+                <li><a href="#pricing">Narxlar</a></li>
+            </ul>
+            <a href="#contact" class="nav-btn">Boshlash</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="floating-flags">
+                <span class="flag" style="--delay: 0s; --x: 10%;">🇺🇿</span>
+                <span class="flag" style="--delay: 1s; --x: 25%;">🇬🇧</span>
+                <span class="flag" style="--delay: 2s; --x: 40%;">🇷🇺</span>
+                <span class="flag" style="--delay: 3s; --x: 55%;">🇩🇪</span>
+                <span class="flag" style="--delay: 4s; --x: 70%;">🇫🇷</span>
+                <span class="flag" style="--delay: 5s; --x: 85%;">🇰🇷</span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="slide-in">Yangi Tilni <span class="highlight">Oson</span> Va <span class="highlight">Qiziqarli</span> O'rganing!</h1>
+            <p class="slide-in">Interaktiv darslar, native o'qituvchilar va zamonaviy usullar bilan tezda til o'rganing</p>
+            <div class="hero-buttons slide-in">
+                <a href="#courses" class="btn btn-primary">Kursni Boshlash</a>
+                <a href="#test" class="btn btn-secondary">Darajani Sinash</a>
+            </div>
+            <div class="hero-stats slide-in">
+                <div class="stat">
+                    <span class="stat-number" data-target="50000">0</span>+
+                    <span class="stat-label">O'quvchilar</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="15">0</span>+
+                    <span class="stat-label">Tillar</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span>%
+                    <span class="stat-label">Muvaffaqiyat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages" class="languages">
+        <div class="container">
+            <h2 class="section-title slide-in">Qaysi <span class="highlight">Tilni</span> O'rganmoqchisiz?</h2>
+            <div class="lang-grid">
+                <div class="lang-card slide-in" data-lang="en">
+                    <div class="lang-flag">🇬🇧</div>
+                    <h3>Ingliz tili</h3>
+                    <p>Global biznes va texnologiya tili</p>
+                    <span class="lang-level">A1 - C2</span>
+                </div>
+                <div class="lang-card slide-in" data-lang="ru">
+                    <div class="lang-flag">🇷🇺</div>
+                    <h3>Rus tili</h3>
+                    <p>MSharq davlatlari uchun muhim til</p>
+                    <span class="lang-level">A1 - C2</span>
+                </div>
+                <div class="lang-card slide-in" data-lang="de">
+                    <div class="lang-flag">🇩🇪</div>
+                    <h3>Nemis tili</h3>
+                    <p=Yevropaning eng kuchli iqtisodiy tili</p>
+                    <span class="lang-level">A1 - C1</span>
+                </div>
+                <div class="lang-card slide-in" data-lang="fr">
+                    <div class="lang-flag">🇫🇷</div>
+                    <h3>Franzuz tili</h3>
+                    <p>Madaniyat va san'at tili</p>
+                    <span class="lang-level">A1 - C1</span>
+                </div>
+                <div class="lang-card slide-in" data-lang="ko">
+                    <div class="lang-flag">🇰🇷</div>
+                    <h3>Koreya tili</h3>
+                    <p>K-pop va K-drama hayronlari uchun</p>
+                    <span class="lang-level">A1 - B2</span>
+                </div>
+                <div class="lang-card slide-in" data-lang="tr">
+                    <div class="lang-flag">🇹🇷</div>
+                    <h3>Turk tili</h3>
+                    <p>O'zga tillarga eng yaqin til</p>
+                    <span class="lang-level">A1 - B2</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title slide-in">Mashhur <span class="highlight">Kurslar</span></h2>
+            <div class="course-tabs">
+                <button class="tab-btn active" data-tab="all">Hammasi</button>
+                <button class="tab-btn" data-tab="beginner">Boshlang'ich</button>
+                <button class="tab-btn" data-tab="intermediate">O'rta</button>
+                <button class="tab-btn" data-tab="advanced">Yuqori</button>
+            </div>
+            <div class="course-grid">
+                <div class="course-card slide-in" data-level="beginner">
+                    <div class="course-badge">Mashhur</div>
+                    <div class="course-icon">📚</div>
+                    <h3>Ingliz tili A1-A2</h3>
+                    <p>Boshlang'ich darajada ingliz tilini o'rganing</p>
+                    <div class="course-info">
+                        <span>⏱️ 3 oy</span>
+                        <span>📝 48 dars</span>
+                    </div>
+                    <div class="course-price">
+                        <span class="old-price">1,200,000</span>
+                        <span class="new-price">800,000 so'm</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Sotib olish</a>
+                </div>
+                <div class="course-card slide-in" data-level="intermediate">
+                    <div class="course-icon">💼</div>
+                    <h3>Business English</h3>
+                    <p>Biznes uchun ingliz tili</p>
+                    <div class="course-info">
+                        <span>⏱️ 4 oy</span>
+                        <span>📝 64 dars</span>
+                    </div>
+                    <div class="course-price">
+                        <span class="new-price">1,500,000 so'm</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Sotib olish</a>
+                </div>
+                <div class="course-card slide-in" data-level="beginner">
+                    <div class="course-icon">🇰🇷</div>
+                    <h3>Koreya tili</h3>
+                    <p>K-drama va K-pop uchun koreya tili</p>
+                    <div class="course-info">
+                        <span>⏱️ 6 oy</span>
+                        <span>📝 72 dars</span>
+                    </div>
+                    <div class="course-price">
+                        <span class="old-price">1,800,000</span>
+                        <span class="new-price">1,200,000 so'm</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Sotib olish</a>
+                </div>
+                <div class="course-card slide-in" data-level="advanced">
+                    <div class="course-icon">🎯</div>
+                    <h3>IELTS Tayyorlov</h3>
+                    <p>IELTS imtihoniga to'liq tayyorlov</p>
+                    <div class="course-info">
+                        <span>⏱️ 5 oy</span>
+                        <span>📝 80 dars</span>
+                    </div>
+                    <div class="course-price">
+                        <span class="new-price">2,000,000 so'm</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Sotib olish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="test" class="test-section">
+        <div class="container">
+            <div class="test-wrapper">
+                <div class="test-info slide-in">
+                    <h2>Tilingiz Darajasini <span class="highlight">Sinab Ko'ring</span></h2>
+                    <p>10 ta savolga javob bering va o'z darajangizni aniqlang</p>
+                    <div class="test-timer" id="testTimer">
+                        <span class="timer-icon">⏱️</span>
+                        <span class="timer-text">05:00</span>
+                    </div>
+                </div>
+                <div class="test-box slide-in" id="testBox">
+                    <div class="test-progress">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="question-container" id="questionContainer">
+                        <h3 class="question-number">Savol <span id="currentQ">1</span>/10</h3>
+                        <p class="question-text" id="questionText">Loading...</p>
+                        <div class="answers" id="answersContainer">
+                            <!-- Answers will be loaded dynamically -->
+                        </div>
+                    </div>
+                    <div class="test-result" id="testResult" style="display: none;">
+                        <h3>Sizning darajangiz: <span id="resultLevel">B1</span></h3>
+                        <p id="resultMessage">Ajoyib natija!</p>
+                        <button class="btn btn-primary" onclick="resetTest()">Qaytadan Sinash</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title slide-in">O'quvchilarimiz <span class="highlight">Fikrlari</span></h2>
+            <div class="reviews-slider">
+                <div class="review-card slide-in">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"LinguaFlow orqali 3 oyda ingliz tilini erkin gaplasha boshladim. Juda qulay va qiziqarli platforma!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <h4>Dilnoza Karimova</h4>
+                            <span>Ingliz tili kursi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card slide-in">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"O'g'lim koreya tilini o'rganmoqchi edi. LinguaFlow unga juda yoqdi endi K-dramalarni tushunadi!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-info">
+                            <h4>Bobur Aliyev</h4>
+                            <span>Ota-ona</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card slide-in">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"IELTS dan 7.0 ball oldim! O'qituvchilar juda tajribali va materiallar sifatli."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">👨‍🎓</div>
+                        <div class="author-info">
+                            <h4>Sardor Raximov</h4>
+                            <span>IELTS kursi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title slide-in">Narxlar <span class="highlight">Jadvali</span></h2>
+            <div class="pricing-grid">
+                <div class="pricing-card slide-in">
+                    <h3>Boshlang'ich</h3>
+                    <div class="price">500,000 <span>so'm/oy</span></div>
+                    <ul class="features">
+                        <li>✓ 1 ta til</li>
+                        <li>✓ Asosiy darslar</li>
+                        <li>✓ Testlar</li>
+                        <li>✓ Mobile ilova</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Tanlash</a>
+                </div>
+                <div class="pricing-card featured slide-in">
+                    <div class="popular-badge">Mashhur</div>
+                    <h3>Pro</h3>
+                    <div class="price">1,000,000 <span>so'm/oy</span></div>
+                    <ul class="features">
+                        <li>✓ 3 ta til</li>
+                        <li>✓ Barcha darslar</li>
+                        <li>✓ Native o'qituvchi</li>
+                        <li>✓ Sertifikat</li>
+                        <li>✓ 24/7 qo'llab-quvvatlash</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Tanlash</a>
+                </div>
+                <div class="pricing-card slide-in">
+                    <h3>Business</h3>
+                    <div class="price">2,000,000 <span>so'm/oy</span></div>
+                    <ul class="features">
+                        <li>✓ Cheksiz tillar</li>
+                        <li>✓ Shaxsiy o'qituvchi</li>
+                        <li>✓ Business kurslar</li>
+                        <li>✓ Jamoa uchun</li>
+                        <li>✓ VIP qo'llab-quvvatlash</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Tanlash</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info slide-in">
+                    <h2>Bepul <span class="highlight">Sinov Darsiga</span> Yoziling</h2>
+                    <p>Ma'lumotlaringizni kiriting va biz siz bilan bog'lanamiz</p>
+                    <div class="contact-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>30 daqiqa bepul sinov</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Shaxsiy reja</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Majburiyat yo'q</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form slide-in">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Telefon raqamingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Qaysi tilni o'rganmoqchisiz?</option>
+                            <option value="en">Ingliz tili</option>
+                            <option value="ru">Rus tili</option>
+                            <option value="de">Nemis tili</option>
+                            <option value="fr">Franzuz tili</option>
+                            <option value="ko">Koreya tili</option>
+                            <option value="tr">Turk tili</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>🌍 LinguaFlow</h3>
+                    <p>Til o'rganishni qiziqarli va oson qilamiz</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sahifalar</h4>
+                    <a href="#">Bosh sahifa</a>
+                    <a href="#">Kurslar</a>
+                    <a href="#">Narxlar</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Yordam</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Aloqa</a>
+                    <a href="#">Maxfiylik</a>
+                    <a href="#">Foydalanish shartlari</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Ijtimoiy tarmoqlar</h4>
+                    <div class="social-links">
+                        <a href="#">📱 Telegram</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">💬 YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LinguaFlow. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
